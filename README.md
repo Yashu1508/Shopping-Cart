@@ -1,12 +1,19 @@
-# React + Vite
+# 🛒 Shopping Cart App (Redux Toolkit)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern shopping cart application built using **React** and **Redux Toolkit** for efficient state management. This project demonstrates how to manage global state for cart items, quantities, and total price in a scalable way.
 
-Currently, two official plugins are available:
+## 🚀 Tech Stack
+- React.js
+- Redux Toolkit
+- JavaScript (ES6+)
+- HTML5 & CSS3
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+- Add items to cart
+- Remove items from cart
+- Update item quantity
+- Real-time cart total calculation
+- Centralized state management using Redux Toolkit
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Setup & Run
+- run npm i && npm start for both client and server side to start the development server
