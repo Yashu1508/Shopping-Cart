@@ -16,4 +16,4 @@ A modern shopping cart application built using **React** and **Redux Toolkit** f
 - Centralized state management using Redux Toolkit
 
 ## 📦 Setup & Run
-- run npm i && npm start for both client and server side to start the development server
+- npm i && npm run dev for both client and server side to start the development server
